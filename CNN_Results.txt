@@ -1,0 +1,14 @@
+PROJECT: AI-Based Autonomous Glass Cleaning Robot
+
+Dataset Test Images: 117
+CNN Test Accuracy: 88.89%
+CNN Test Loss: 0.2767
+
+Classes:
+1. Clean
+2. Dirty
+
+Technology:
+TensorFlow, Keras, OpenCV, Python
+
+Project Type: Software-Based Simulation

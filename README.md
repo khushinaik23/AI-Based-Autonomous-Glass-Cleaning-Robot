@@ -1,41 +1,49 @@
-# AI-Based Autonomous Glass Cleaning Robot
+AI-Based Autonomous Glass Cleaning Robot
 
-A completely software-based academic prototype that demonstrates autonomous glass cleaning using computer vision and intelligent path planning.
+1. Project Overview
 
-## Features
-- Upload glass/window images
-- Image preprocessing
-- Simple dirt-region detection using OpenCV
-- Edge/obstacle indication
-- Zig-zag coverage path planning
-- Visual cleaning-path simulation
-- Basic performance metrics
+This project develops a software-based autonomous glass cleaning robot using Artificial Intelligence, Computer Vision and Intelligent Path Planning.
 
-## Software Stack
-- Python
-- Streamlit
-- OpenCV
-- NumPy
-- Pillow
+The system identifies dirty glass regions, classifies glass images using a CNN model, plans a robot movement path and simulates the cleaning process.
 
-## Run locally
+2. Technologies Used
 
-```bash
-python -m pip install -r requirements.txt
-streamlit run app.py
-```
+* Python
+* TensorFlow and Keras
+* Convolutional Neural Network (CNN)
+* OpenCV
+* NumPy
+* Matplotlib
+* Scikit-learn
 
-Open the local Streamlit URL shown in the terminal.
+3. Main Modules
 
-## Project Flow
+1. Glass Image Input
+2. Clean and Dirty Classification
+3. Dirty Region Detection
+4. Intelligent Path Planning
+5. Obstacle Avoidance
+6. Robot Movement Simulation
+7. Cleaning Coverage Calculation
+8. Final Results Visualization
 
-Image/Video Input
-→ Preprocessing
-→ Dirt & Obstacle Detection
-→ Intelligent Path Planning
-→ Cleaning Simulation
-→ Result
+4. CNN Model Results
 
-## Important academic note
+* Dataset test images: 117
+* Test accuracy: 88.89%
+* Test loss: 0.2767
+* Classes: Clean and Dirty
 
-This repository is a prototype implementation. It does not control a physical robot. The computer-vision detector is intentionally lightweight; a future version can use a labeled dataset and a trained object-detection/segmentation model for stronger dirt and obstacle detection.
+5. Simulation
+
+The robot movement and obstacle avoidance are demonstrated through Python-based simulation.
+
+OpenCV inpainting is used to create a simulated cleaned-glass visualization.
+
+6. Important Note
+
+This is a software-only project. Physical robot movement and actual glass cleaning have not been implemented.
+
+7. Conclusion
+
+The project demonstrates how CNN-based image classification, computer vision and intelligent path planning can be integrated into a simulated autonomous glass cleaning system.
